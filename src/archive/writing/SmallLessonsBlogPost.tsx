@@ -1,4 +1,4 @@
-import BlogPost from '@/components/BlogPost';
+import BlogPost from '@/archive/writing/BlogPost';
 
 type Lesson = { lead: string; rest: string };
 type Section = { heading: string; lessons: Lesson[] };

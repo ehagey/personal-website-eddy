@@ -1,5 +1,5 @@
 
-import BlogPost from '@/components/BlogPost';
+import BlogPost from '@/archive/writing/BlogPost';
 
 const ManBlogPost = () => {
   return <BlogPost 

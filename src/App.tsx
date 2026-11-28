@@ -8,10 +8,6 @@ import { ThemeProvider } from "@/context/ThemeContext";
 import Index from "./pages/Index";
 
 import NotFound from "./pages/NotFound";
-import DependableBlogPost from "./pages/DependableBlogPost";
-import MentalModelsBlogPost from "./pages/MentalModelsBlogPost";
-import ProduceBlogPost from "./pages/ProduceBlogPost";
-import SmallLessonsBlogPost from "./pages/SmallLessonsBlogPost";
 import PageTracker from "./components/PageTracker";
 
 
@@ -28,9 +24,6 @@ const App = () => (
           <Routes>
             <Route path="/" element={<Index />} />
             
-            <Route path="/blog/small-lessons" element={<SmallLessonsBlogPost />} />
-            <Route path="/blog/produce-more-than-you-consume" element={<ProduceBlogPost />} />
-            <Route path="/blog/on-mental-models" element={<MentalModelsBlogPost />} />
             
             {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
             <Route path="*" element={<NotFound />} />

@@ -5,7 +5,6 @@ import AboutSection from '@/components/AboutSection';
 import PublicationsSection from '@/components/PublicationsSection';
 import InTheNewsSection from '@/components/InTheNewsSection';
 import InvitedTalksSection from '@/components/InvitedTalksSection';
-import WritingSection from '@/components/WritingSection';
 import TeachingAssistanceSection from '@/components/TeachingAssistanceSection';
 import AwardsSection from '@/components/AwardsSection';
 import RevealSection from '@/components/RevealSection';
@@ -15,7 +14,6 @@ const sections = [
   { value: 'in-the-news', title: 'In the News', Content: InTheNewsSection },
   { value: 'invited-talks', title: 'Invited Talks', Content: InvitedTalksSection },
   { value: 'teaching-assistance', title: 'Teaching Assistance', Content: TeachingAssistanceSection },
-  { value: 'writing', title: 'Writing', Content: WritingSection },
   { value: 'awards', title: 'Awards and Honors', Content: AwardsSection },
 ];
 
@@ -75,7 +73,7 @@ const Index = () => {
 
         <div style={{ maxWidth: '600px', margin: '0 auto', padding: '0 20px 20px 20px' }}>
           <p style={{ fontSize: '11px', color: 'var(--site-text-faint)', textAlign: 'left' }}>
-            Last updated: November 7, 2026
+            Last updated: November 28, 2026
           </p>
         </div>
       </main>
