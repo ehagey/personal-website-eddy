@@ -33,7 +33,7 @@ const PublicationsSection = () => {
           marginBottom: '8px'
         }}>
             <span style={{ color: 'var(--site-text-faint)', fontWeight: 'normal' }}>1. </span>
-            <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7577638" target="_blank" rel="noopener noreferrer" style={{
+            <a href="https://www.pymnts.com/cpi-posts/generative-ai-and-competition-for-web-data/" target="_blank" rel="noopener noreferrer" style={{
             color: 'var(--site-link)',
             textDecoration: 'underline'
           }}>
@@ -48,7 +48,7 @@ const PublicationsSection = () => {
           fontSize: '13px',
           color: 'var(--site-text-faint)',
           marginBottom: '5px'
-        }}>Forthcoming in CPI TechREG Chronicle</p>
+        }}>CPI TechREG Chronicle, 2026</p>
         </div>
 
         <div style={{

@@ -219,7 +219,7 @@ const AboutSection = () => {
           fontSize: '14px',
           color: 'var(--site-text)',
           marginBottom: '15px'
-        }}>Undergraduate researcher at McGill University · Generative AI and economic decision-making</p>
+        }}>Generative AI and Operations</p>
         <div style={{
         fontSize: '14px',
         lineHeight: '1.6',
@@ -257,7 +257,7 @@ const AboutSection = () => {
 
           <p style={{
           marginBottom: '10px'
-        }}>My research interest is at the intersection of generative AI and economic decision-making. I'm interested in how large language models behave when they're deployed in high-stakes commercial settings, and what biases emerge when they do. Across this work, I combine empirical methods from statistics with AI system building, and I care about findings that are useful to both academics and the practitioners who deploy these systems.</p>
+        }}>My research interest is at the intersection of generative AI and operations. As firms increasingly delegate judgment to large language models and agentic systems, I'm interested in how these systems make decisions, how reliable they are, and how to design better ones. So far, our work has spanned pricing and wage-setting, data collection and competition for data, and AI strategy. We are now studying how multi-agent systems can combine LLMs, machine learning, and optimization to improve predictions and recommend operational decisions. Across this work, I combine empirical methods from statistics with AI system building, and I care about findings that are useful to both academics and the practitioners who deploy these systems.</p>
 
           <p style={{
           marginBottom: '10px'
