@@ -219,7 +219,7 @@ const AboutSection = () => {
           fontSize: '14px',
           color: 'var(--site-text)',
           marginBottom: '15px'
-        }}>Generative AI and Operations</p>
+        }}>Undergraduate researcher at McGill University · Generative AI and Operations</p>
         <div style={{
         fontSize: '14px',
         lineHeight: '1.6',
